@@ -30,5 +30,6 @@ Demonstrated gesture-driven poses on the provided platform. Some counts or confi
 | --- | --- |
 | [`docs/architecture.md`](docs/architecture.md) | Engineering details and validation boundary |
 | [`media/README.md`](media/README.md) | Project-specific evidence index |
+| [`software/`](software/README.md) | Basic and advanced camera-vision modules, dependencies, and run notes |
 
-**Source status:** This is a project write-up. The original implementation has not been verified for public release, so this repository does not provide flashable firmware or runnable source.
+**Source status:** Two runnable webcam-perception variants are included in [`software/`](software/README.md). The original gesture application and hardware bridge are separate; these supporting variants are not the full LEAP Hand controller.
