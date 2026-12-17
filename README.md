@@ -32,4 +32,4 @@ Demonstrated gesture-driven poses on the provided platform. Some counts or confi
 | [`media/README.md`](media/README.md) | Project-specific evidence index |
 | [`software/`](software/README.md) | Basic and advanced camera-vision modules, dependencies, and run notes |
 
-**Source status:** Two runnable webcam-perception variants are included in [`software/`](software/README.md). The original gesture application and hardware bridge are separate; these supporting variants are not the full LEAP Hand controller.
+**Source status:** Two runnable webcam-perception variants and the original standalone rock-paper-scissors vision classifier are included in [`software/`](software/README.md). The dedicated counting application and LEAP Hand motor bridge are separate and are not included.
