@@ -32,4 +32,4 @@ Demonstrated gesture-driven poses on the provided platform. Some counts or confi
 | [`media/README.md`](media/README.md) | Project-specific evidence index |
 | [`software/`](software/README.md) | Basic and advanced camera-vision modules, dependencies, and run notes |
 
-**Source status:** Two runnable webcam-perception variants and the original standalone rock-paper-scissors vision classifier are included in [`software/`](software/README.md). The dedicated counting application and LEAP Hand motor bridge are separate and are not included.
+**Source status:** Two runnable webcam-perception variants and the original standalone rock-paper-scissors vision classifier are included in [`software/`](software/README.md). Its `classify_gesture()` function counts four non-thumb finger extensions internally for the RPS rules; it is not a general-purpose finger-counting demo. This repository does not publish a robot motor bridge.
